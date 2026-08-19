@@ -4,9 +4,78 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Aref+Ruqaa:wght@400;700&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Gulzar&family=Lateef:wght@200;300;400;500;600;700;800&family=New+Tegomin&family=Playpen+Sans+Arabic:wght@100..800&display=swap" rel="stylesheet">
+    <style> 
+    body {
+
+         --s: 80px; /* control the size*/
+  --c1: #ffffff;
+  --c2: #e8def7;
+  
+  --_g: var(--c1)        6.1%,var(--c2)  6.4% 18.6%,var(--c1) 18.9% 31.1%,
+        var(--c2) 31.4% 43.6%,var(--c1) 43.9% 56.1%,var(--c2) 56.4% 68.6%,#0000 68.9%;
+  background:
+    radial-gradient(var(--s) at 100% 0   ,var(--_g)),
+    radial-gradient(var(--s) at 0    0   ,var(--_g)),
+    radial-gradient(var(--s) at 0    100%,var(--_g)),
+    radial-gradient(var(--s) at 100% 100%,var(--_g)) var(--c1);
+  background-size: var(--s) var(--s);
+
+
+    }
+    header {
+        text-align: center;
+        font-family: "Playpen Sans Arabic", cursive;
+
+        background-color: #BB99E0;
+    }
+    nav {
+        border: 2px solid #a172bf;
+        border-radius: 10px;
+        position: sticky;
+        z-index: 100;
+        padding: 7.5px;
+        background-color:#ffffff;
+        align-items: stretch;
+        text-align: center;
+        top: 0;
+    }
+    nav a {
+     color: #BB99E0 !important;
+     font-family: "Playpen Sans Arabic", cursive;
+     padding: 7px;
+     font-size: 13px;
+     font-weight: 500;
+     text-decoration: none;
+}
+
+
+
+
+
+
+    </style>
 </head>
 <body>
-    تجربة، محل  تميز نوره؟
+    <header> 
+
+        <img src="Apple.jpg" style=" width: 100px ; height: 100px; margin-top: 10px; margin-bottom: -10px;">
+        <p style="padding-top: -3px; padding-bottom: 10px; color: #ffffff;">كل ما تحتاجه المرأة</p>
+
+
+    </header>
+
+    <nav>
+      <a href="#All">جميع المنتجات</a>
+      <a href="#Cover">الجلة</a>
+      <a href="#Rug">السجادات</a>
+      <a href="#Incense">الدخون</a>
+      <a href="#Spices">البهارات</a>
+    </nav>
+
+
     
 </body>
 </html>
